@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitap Dünyası</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#anasayfa">Ana Sayfa</a></li>
+            <li><a href="#hakkimizda">Hakkımızda</a></li>
+            <li><a href="#kitaplar">Kitaplar</a></li>
+            <li><a href="#satin-al">Satın Al</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+            <li class="search-icon"><a href="#"><i class="fas fa-search"></i> Kitap Ara</a></li>
+        </ul>
+    </nav>
+
+    <section id="anasayfa" class="full-height">
+        <div class="hero-text">
+            <h1>Kitap Dünyası</h1>
+            <p>Okumanın büyülü dünyasına adım atın</p>
+        </div>
+    </section>
+
+    <section id="hakkimizda" class="section-padding">
+        <div class="container">
+            <h2>Hakkımızda</h2>
+            <p>Kitap Dünyası, 2010 yılından beri kitap severlere en kaliteli eserleri ulaştırmak için çalışmaktadır. Amacımız, okurlarımızı yeni dünyalarla buluşturmak ve okuma kültürünü yaygınlaştırmaktır.</p>
+            <p>Geniş kitap yelpazemizde her yaşa ve zevke uygun binlerce eser bulunmaktadır. Müşteri memnuniyetini ön planda tutarak, kitap sevgisini paylaşmaya devam ediyoruz.</p>
+        </div>
+    </section>
+
+    <section id="kitaplar" class="section-padding">
+        <div class="container">
+            <h2>Kitaplarımız</h2>
+            <div class="books-grid">
+                <div class="book-card" data-book="kucuk-prens">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Küçük Prens">
+                    <h3>Küçük Prens</h3>
+                    <p class="author">Antoine de Saint-Exupéry</p>
+                    <p class="price">25 TL</p>
+                    <p class="description">Dünyaca ünlü bu klasik eser, büyüklerin dünyasına çocuk gözüyle bakıyor.</p>
+                </div>
+                <div class="book-card" data-book="suc-ve-ceza">
+                    <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Suç ve Ceza">
+                    <h3>Suç ve Ceza</h3>
+                    <p class="author">Fyodor Dostoyevski</p>
+                    <p class="price">30 TL</p>
+                    <p class="description">Rus edebiyatının başyapıtlarından biri olan bu roman, insan psikolojisini derinlemesine inceler.</p>
+                </div>
+                <div class="book-card" data-book="simyaci">
+                    <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Simyacı">
+                    <h3>Simyacı</h3>
+                    <p class="author">Paulo Coelho</p>
+                    <p class="price">28 TL</p>
+                    <p class="description">Kişisel gelişim temasını masalsı bir dille anlatan modern bir klasik.</p>
+                </div>
+                <div class="book-card" data-book="1984">
+                    <img src="https://images.unsplash.com/photo-1629992101753-56d196c8aabb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="1984">
+                    <h3>1984</h3>
+                    <p class="author">Beyaz Diş</p>
+                    <p class="price">26 TL</p>
+                    <p class="description">Distopik bir gelecek tasvir eden bu roman, günümüz toplumuna da ışık tutuyor.</p>
+                </div>
+                <div class="book-card" data-book="sefiller">
+                    <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Sefiller">
+                    <h3>Sefiller</h3>
+                    <p class="author">Victor Hugo</p>
+                    <p class="price">32 TL</p>
+                    <p class="description">Fransız edebiyatının en önemli eserlerinden biri olan bu roman, insanlık durumunu derinlemesine ele alır.</p>
+                </div>
+                <div class="book-card" data-book="savas-ve-barıs">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Savaş ve Barış">
+                    <h3>Savaş ve Barış</h3>
+                    <p class="author">Lev Tolstoy</p>
+                    <p class="price">35 TL</p>
+                    <p class="description">Rus edebiyatının dev eseri, Napolyon savaşları dönemini anlatır.</p>
+                </div>
+                <div class="book-card" data-book="donusum">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Dönüşüm">
+                    <h3>Dönüşüm</h3>
+                    <p class="author">Franz Kafka</p>
+                    <p class="price">22 TL</p>
+                    <p class="description">Gregor Samsa'nın bir sabah kendini dev bir böceğe dönüşmüş bulmasıyla başlayan modern bir klasik.</p>
+                </div>
+                <div class="book-card" data-book="yabanci">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Yabancı">
+                    <h3>Yabancı</h3>
+                    <p class="author">Albert Camus</p>
+                    <p class="price">24 TL</p>
+                    <p class="description">Varoluşçuluğun başyapıtlarından biri olan bu roman, hayatın anlamını sorgular.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="satin-al" class="section-padding">
+        <div class="container">
+            <h2>Satın Al</h2>
+            <div class="purchase-form">
+                <div class="form-group">
+                    <label for="book-name">Kitap Adı:</label>
+                    <input type="text" id="book-name" placeholder="Aradığınız kitabın adını yazın" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Ad Soyad:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Adres:</label>
+                    <textarea id="address" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="card">Kredi Kartı No:</label>
+                    <input type="text" id="card" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiry">Son Kullanma:</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV:</label>
+                        <input type="text" id="cvv" required>
+                    </div>
+                </div>
+                <button class="btn">Satın Al</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="iletisim" class="section-padding">
+        <div class="container">
+            <h2>İletişim</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Kitap Caddesi, Beyoğlu/İstanbul</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>(0212) 123 45 67</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@kitapdunyasi.com</p>
+                </div>
+            </div>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Kitap Dünyası. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <div class="search-modal">
+        <div class="search-content">
+            <span class="close-search">&times;</span>
+            <h3>Kitap Ara</h3>
+            <div class="search-input-container">
+                <input type="text" id="modal-search-input" placeholder="Kitap adı veya yazar ara...">
+                <button class="btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="search-results" id="search-results">
+                <div class="no-results">Arama yapmak için bir kitap adı veya yazar girin</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Book data
+        const books = [
+            {
+                id: "kucuk-prens",
+                title: "Küçük Prens",
+                author: "Antoine de Saint-Exupéry",
+                price: "25 TL",
+                description: "Dünyaca ünlü bu klasik eser, büyüklerin dünyasına çocuk gözüyle bakıyor.",
+                image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "suc-ve-ceza",
+                title: "Suç ve Ceza",
+                author: "Fyodor Dostoyevski",
+                price: "30 TL",
+                description: "Rus edebiyatının başyapıtlarından biri olan bu roman, insan psikolojisini derinlemesine inceler.",
+                image: "https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "simyaci",
+                title: "Simyacı",
+                author: "Paulo Coelho",
+                price: "28 TL",
+                description: "Kişisel gelişim temasını masalsı bir dille anlatan modern bir klasik.",
+                image: "https://images.unsplash.com/photo-1531346878377-a5be20888e57?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "1984",
+                title: "1984",
+                author: "George Orwell",
+                price: "26 TL",
+                description: "Distopik bir gelecek tasvir eden bu roman, günümüz toplumuna da ışık tutuyor.",
+                image: "https://images.unsplash.com/photo-1600189261867-8e3a5cb2c4bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "sefiller",
+                title: "Sefiller",
+                author: "Victor Hugo",
+                price: "32 TL",
+                description: "Fransız edebiyatının en önemli eserlerinden biri olan bu roman, insanlık durumunu derinlemesine ele alır.",
+                image: "https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "savas-ve-barıs",
+                title: "Savaş ve Barış",
+                author: "Lev Tolstoy",
+                price: "35 TL",
+                description: "Rus edebiyatının dev eseri, Napolyon savaşları dönemini anlatır.",
+                image: "https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "donusum",
+                title: "Dönüşüm",
+                author: "Franz Kafka",
+                price: "22 TL",
+                description: "Gregor Samsa'nın bir sabah kendini dev bir böceğe dönüşmüş bulmasıyla başlayan modern bir klasik.",
+                image: "https://images.unsplash.com/photo-1510172951991-856a62a9e395?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            },
+            {
+                id: "yabanci",
+                title: "Yabancı",
+                author: "Albert Camus",
+                price: "24 TL",
+                description: "Varoluşçuluğun başyapıtlarından biri olan bu roman, hayatın anlamını sorgular.",
+                image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+            }
+        ];
+
+        // Search modal functionality
+        const searchIcon = document.querySelector('.search-icon');
+        const searchModal = document.querySelector('.search-modal');
+        const closeSearch = document.querySelector('.close-search');
+        const searchInput = document.getElementById('modal-search-input');
+        const searchResults = document.getElementById('search-results');
+        
+        searchIcon.addEventListener('click', () => {
+            searchModal.style.display = 'block';
+            searchInput.focus();
+        });
+        
+        closeSearch.addEventListener('click', () => {
+            searchModal.style.display = 'none';
+        });
+        
+        window.addEventListener('click', (e) => {
+            if (e.target === searchModal) {
+                searchModal.style.display = 'none';
+            }
+        });
+
+        // Search functionality
+        searchInput.addEventListener('input', () => {
+            const searchTerm = searchInput.value.toLowerCase();
+            
+            if (searchTerm.length === 0) {
+                searchResults.innerHTML = '<div class="no-results">Arama yapmak için bir kitap adı veya yazar girin</div>';
+                return;
+            }
+            
+            const filteredBooks = books.filter(book => 
+                book.title.toLowerCase().includes(searchTerm) || 
+                book.author.toLowerCase().includes(searchTerm)
+            );
+            
+            displaySearchResults(filteredBooks);
+        });
+
+        function displaySearchResults(results) {
+            if (results.length === 0) {
+                searchResults.innerHTML = '<div class="no-results">Aradığınız kitap bulunamadı</div>';
+                return;
+            }
+            
+            let html = '';
+            results.forEach(book => {
+                html += `
+                    <div class="result-item" data-book="${book.id}">
+                        <img src="${book.image}" alt="${book.title}">
+                        <div>
+                            <h4>${book.title}</h4>
+                            <p class="author">${book.author}</p>
+                            <p class="price">${book.price}</p>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            searchResults.innerHTML = html;
+            
+            // Add click event to result items
+            document.querySelectorAll('.result-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    const bookId = item.getAttribute('data-book');
+                    const book = books.find(b => b.id === bookId);
+                    document.getElementById('book-name').value = book.title;
+                    searchModal.style.display = 'none';
+                    document.getElementById('satin-al').scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        }
+    </script>
+</body>
+</html>
